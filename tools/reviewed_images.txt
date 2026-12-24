@@ -1,0 +1,4 @@
+# Pictures that a person looked at and that hold no hidden data (no EXIF, GPS,
+# author or prompt). The privacy scan fails on any other picture.
+# One per line: SHA-256, a space, the path.
+7c7bbf633e387cb16a84894a292ac3ffcdf16138e7183e9cdb07d0ccb96e67a7 assets/banner.jpg

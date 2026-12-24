@@ -1,0 +1,15 @@
+# Private word list for the privacy scan. Never commit it.
+.scrub-terms
+
+# Secrets and local settings
+.env*
+*.pem
+*.key
+*token*.json
+*credentials*.json
+
+# Local clutter
+.DS_Store
+__pycache__/
+*.log
+tmp/
